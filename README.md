@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Sagnik Das 👋
 
-<!--
-**Sagnik-dev-afk/Sagnik-dev-afk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Cyber Security Engineer and Computer Science & Engineering undergraduate at MIT-WPU. I focus on threat analysis, network security, and vulnerability assessments—actively exploring network traffic analysis, web application security testing, and hands-on CTF challenges.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛡 Security Arsenal & Skills
+
+* **Security Tools:** Wireshark, Nmap, Metasploit, Burp Suite, Nessus
+* **Vulnerability & Threat Assessment:** Vulnerability Assessment, Threat Detection, Penetration Testing Basics
+* **Networking & Protocols:** TCP/IP, OSI Model, Firewalls, VPN, DNS, Routing & Switching
+* **Environments & OS:** Linux (Kali Linux, Ubuntu), Windows
+* **Scripting & Web:** Python, Bash Scripting, HTML, CSS
+
+---
+
+### 🎯 Current Focus & Activities
+
+* 🚩 Participating in online Capture The Flag (CTF) challenges and cybersecurity workshops.
+* 🔍 Sharpening practical offensive and defensive skills across virtual lab environments.
+* 📚 Deepening knowledge in network traffic auditing, automated vulnerability scanning, and secure systems configuration.
+
+---
+
+### 📫 Connect With Me
+
+* **LinkedIn:** [linkedin.com/in/sagnikdas-afk](https://www.linkedin.com/in/sagnikdas-afk)
+* **Email:** [sagniksubratadas.2006@gmail.com](mailto:sagniksubratadas.2006@gmail.com)
+* **Location:** Pune, Maharashtra, India
