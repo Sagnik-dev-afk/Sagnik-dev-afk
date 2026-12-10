@@ -26,4 +26,5 @@ Aspiring Cyber Security Engineer and Computer Science & Engineering undergraduat
 
 * **LinkedIn:** [linkedin.com/in/sagnikdas-afk](https://www.linkedin.com/in/sagnikdas-afk)
 * **Email:** [sagniksubratadas.2006@gmail.com](mailto:sagniksubratadas.2006@gmail.com)
+* **Blog** [https://medium.com/@dassagnik493](https://medium.com/@dassagnik493)
 * **Location:** Pune, Maharashtra, India
